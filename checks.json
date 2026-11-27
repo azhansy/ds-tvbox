@@ -9,10 +9,10 @@
   },
   "vod": {
     "url": "http://www.饭太硬.cc/tv",
-    "version": "478940c415e9213b1a8a454423b7ff93b7468cb5c4627949cb9caf96ef6bc16f",
+    "version": "dd954fe2f80024f3c86e995bca2282f81ac571a95d047aff60d714d13cd1d2c1",
     "detail": "配置解析、50 个站点结构、插件 DEX 和 MD5 校验通过；电视端搜索及影片播放未验证",
     "status": "ok",
-    "updated_at": "2026-11-25 03:01 UTC",
-    "verified_at": "2026-11-25 03:01 UTC"
+    "updated_at": "2026-11-27 02:09 UTC",
+    "verified_at": "2026-11-27 02:09 UTC"
   }
 }
